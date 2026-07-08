@@ -1,0 +1,7 @@
+=== LOAN APPROVAL TRAINING LOG ===
+
+Logistic Regression: Accuracy=88.00%, F1=0.8629, AUC=0.9465, Time=0.0s
+Decision Tree: Accuracy=84.75%, F1=0.8190, AUC=0.9085, Time=0.0s
+Random Forest: Accuracy=87.00%, F1=0.8531, AUC=0.9553, Time=0.2s
+XGBoost: Accuracy=87.25%, F1=0.8579, AUC=0.9640, Time=0.2s
+Gradient Boosting: Accuracy=88.25%, F1=0.8669, AUC=0.9622, Time=1.0s
